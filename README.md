@@ -1,6 +1,6 @@
 # Hi there! 👋
 
-Biomedical Engineer
+UNSW Graduate -> Biomedical Engineer at WalkingTall
 
 ## Get in touch
 
